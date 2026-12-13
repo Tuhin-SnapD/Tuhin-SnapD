@@ -11,7 +11,7 @@
   <p>
     <a href="https://github.com/Tuhin-SnapD"><img src="https://img.shields.io/badge/GitHub-View%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
     <a href="https://www.linkedin.com/in/tuhin-chakrabarty-1074aa19b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-    <a href="https://tuhinc-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://tuhinc.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://tuhinc.netlify.app/">Tuhin Chakrabarty</a>
   </p>
   <p>
@@ -104,7 +104,7 @@ I'm a software engineer based in **Bengaluru, India**, currently working at **Pa
   <a href="https://github.com/Tuhin-SnapD"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/tuhin-chakrabarty-1074aa19b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.hackerrank.com/profile/tuhinchakrabart1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="https://tuhinc-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://tuhinc.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:tuhin.snapd@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br/><br/>
   <sub>Thanks for stopping by — always happy to connect with people who build useful things.</sub>
