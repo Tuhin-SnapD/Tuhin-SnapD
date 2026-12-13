@@ -12,6 +12,7 @@
     <a href="https://github.com/Tuhin-SnapD"><img src="https://img.shields.io/badge/GitHub-View%20Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
     <a href="https://www.linkedin.com/in/tuhin-chakrabarty-1074aa19b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
     <a href="https://tuhinc-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://tuhinc.netlify.app/">Tuhin Chakrabarty</a>
   </p>
   <p>
     <img src="https://komarev.com/ghpvc/?username=Tuhin-SnapD&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
