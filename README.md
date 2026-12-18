@@ -31,6 +31,17 @@ I'm a software engineer based in **Bengaluru, India**, currently working at **Pa
 🔎 **Current interests:** Python backend systems, API design, system design, LLMs, and AI agents  
 🤝 **Collaboration:** Open to thoughtful open-source work and practical developer tools
 
+## 🔧 Selected work
+
+Four projects worth opening. Each repository states plainly what is built and what is not.
+
+| Project | What it is |
+| --- | --- |
+| **[CodeMind](https://github.com/Tuhin-SnapD/codemind)** · [live demo](https://tuhin-snapd-codemind.hf.space/) | Commit-pinned codebase intelligence: indexes a repository into symbols, routes, tests and CI history, then answers questions with citations you can open. Python, FastAPI, Tree-sitter. |
+| **[ReconAI](https://github.com/Tuhin-SnapD/reconai)** | Payments ledger and reconciliation service: immutable double-entry journals, signed webhook intake, idempotent payment lifecycle, transactional outbox. Python, PostgreSQL. |
+| **[ShardX](https://github.com/Tuhin-SnapD/shardx)** | Distributed search engine: sharded BM25 over Pebble, synchronous primary/replica writes, etcd-coordinated leadership with fencing. Go, gRPC. |
+| **[Traceveil](https://github.com/Tuhin-SnapD/Traceveil)** · [live demo](https://tuhin-snapd-traceveil.hf.space) | Evidence-first audit console that finds the personal data that deletion jobs miss: identity linking, point-in-time evidence, residual-risk scoring. Python standard library. |
+
 ## ⚡ Engineering focus
 
 <table>
