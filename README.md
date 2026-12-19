@@ -28,10 +28,10 @@ Open pull requests in review across [dask](https://github.com/dask/dask), [redis
 
 ## Experience
 
-**PayU** · Software Engineer II · Dec 2025 to present
+**PayU** · Software Engineer II · Dec 2025 to present<br>
 Payments backend. Python services and APIs behind high-volume transaction flows.
 
-**Bank of America** · Software Engineer · Jul 2023 to Nov 2025
+**Bank of America** · Software Engineer · Jul 2023 to Nov 2025<br>
 Trade booking and maintenance on the Apex and Martini repo trading platform. Tornado API behind the Optimus Global Markets chatbot. A React QA tool that cut manual testing by about 90%.
 
 ## Tools I would defend in an interview
