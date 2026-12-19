@@ -30,18 +30,20 @@ Software Engineer II at PayU, working on payments and backend systems in Python.
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD"><img src="assets/upstream.svg" width="100%" alt="Eleven open pull requests in review across eight upstream projects: four in mozarkai/optics-framework, and one each in apache/airflow, redis-py, confluent-kafka-python, dask, celery, mealie and taskiq."/></a>
 
-Eleven pull requests open in review: [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ATuhin-SnapD) (4), [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [redis/redis-py](https://github.com/redis/redis-py/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [confluentinc/confluent-kafka-python](https://github.com/confluentinc/confluent-kafka-python/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [dask/dask](https://github.com/dask/dask/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [celery/celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [taskiq-python/taskiq](https://github.com/taskiq-python/taskiq/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1).
+<sub>Eleven pull requests open in review: [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ATuhin-SnapD) (4), [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [redis/redis-py](https://github.com/redis/redis-py/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [confluentinc/confluent-kafka-python](https://github.com/confluentinc/confluent-kafka-python/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [dask/dask](https://github.com/dask/dask/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [celery/celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [taskiq-python/taskiq](https://github.com/taskiq-python/taskiq/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1).</sub>
 
 ### Experience
 
-**Software Engineer II, PayU** · Dec 2025 to now · Bengaluru, India
+<div><strong>Software Engineer II</strong>, PayU</div>
+<div align="right"><sub>Dec 2025 to now &middot; Bengaluru, India</sub></div>
 
 Building and maintaining backend systems in the payments domain, with Python, APIs and service-oriented engineering patterns.
 
-**Software Engineer, Bank of America** · Jul 2023 to Nov 2025 · GIFT City, India
+<div><strong>Software Engineer</strong>, Bank of America</div>
+<div align="right"><sub>Jul 2023 to Nov 2025 &middot; GIFT City, India</sub></div>
 
 Worked on trade-booking and maintenance workflows for the Apex / Martini Global Repo Trading Platform. Built a Tornado API supporting the internal Optimus Global Markets chatbot, and a React-based QA automation tool that reduced manual testing time by about 90%.
 
 ### Tools
 
-Python, Go, PostgreSQL, Kafka, Kubernetes, AWS
+`Python` `Go` `PostgreSQL` `Kafka` `Kubernetes` `AWS`
