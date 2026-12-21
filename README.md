@@ -28,9 +28,7 @@ Software Engineer II at PayU, working on payments and backend systems in Python.
 
 ### Open source
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD"><img src="assets/upstream.svg" width="100%" alt="Eleven open pull requests in review across eight upstream projects: four in mozarkai/optics-framework, and one each in apache/airflow, redis-py, confluent-kafka-python, dask, celery, mealie and taskiq."/></a>
-
-<sub>Eleven pull requests open in review: [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ATuhin-SnapD) (4), [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [redis/redis-py](https://github.com/redis/redis-py/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [confluentinc/confluent-kafka-python](https://github.com/confluentinc/confluent-kafka-python/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [dask/dask](https://github.com/dask/dask/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [celery/celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [mealie-recipes/mealie](https://github.com/mealie-recipes/mealie/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1), [taskiq-python/taskiq](https://github.com/taskiq-python/taskiq/pulls?q=is%3Apr+author%3ATuhin-SnapD) (1).</sub>
+**31 pull requests open in review across 27 upstream projects, one merged.** Open in Apache Airflow, dask, celery, redis-py, confluent-kafka-python, mealie, taskiq, optics-framework and 19 more. [See them all](https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD).
 
 ### Experience
 
