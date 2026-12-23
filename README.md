@@ -9,6 +9,8 @@
 
 Software Engineer II at PayU, working on payments and backend systems in Python. Before that, global-markets technology at Bank of America.
 
+<img src="assets/terminal.svg" width="100%" alt="Terminal session: whoami prints Tuhin Chakrabarty, Software Engineer II at PayU, Bengaluru, India; cat stack.txt prints Python, Go, PostgreSQL, Kafka, Kubernetes and AWS; ls ~/projects lists codemind, a codebase Q&amp;A tool with commit-pinned citations, and Traceveil, an audit console for personal-data deletion."/>
+
 ### Selected work
 
 <p>
