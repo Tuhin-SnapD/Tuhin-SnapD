@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Terminal session: whoami prints Tuhin Chakrabarty, Software Engineer II at PayU, Bengaluru, India. cat stack.txt prints Python, Go, PostgreSQL, Kafka, Kubernetes and AWS. ls ~/projects lists codemind, a codebase Q and A tool with commit-pinned citations, and Traceveil, an audit console for personal-data deletion.">
+  <title>Tuhin Chakrabarty: Software Engineer II at PayU, Bengaluru. Python, Go, PostgreSQL, Kafka, Kubernetes, AWS. Projects: codemind and Traceveil.</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 16px; fill: #E6EDF7; white-space: pre; }
+    .mut { fill: #93A4BF; }
+    .pr { fill: #3B82F6; font-weight: 700; }
+    .pj { fill: #3B82F6; font-weight: 700; }
+    .nm { fill: #E6EDF7; font-weight: 700; }
+    .bar { font-size: 12px; letter-spacing: 0.5px; }
+    .cover { fill: #0B1220; transform: translateX(700px); }
+    .c1 { animation: type1 0.9s steps(8) 0.4s both; }
+    .c2 { animation: type2 1.0s steps(15) 1.8s both; }
+    .c3 { animation: type3 1.0s steps(15) 3.2s both; }
+    .o1 { animation: show 0.01s 1.5s both; }
+    .o2 { animation: show 0.01s 2.95s both; }
+    .o3 { animation: show 0.01s 4.35s both; }
+    .o4 { animation: show 0.01s 4.6s both; }
+    .o5 { animation: show 0.01s 4.75s both; }
+    .cur { animation: blink 1s steps(1) 4.85s infinite both; }
+    @keyframes type1 { from { transform: translateX(0); } to { transform: translateX(84px); } }
+    @keyframes type2 { from { transform: translateX(0); } to { transform: translateX(160px); } }
+    @keyframes type3 { from { transform: translateX(0); } to { transform: translateX(160px); } }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .c1, .c2, .c3, .o1, .o2, .o3, .o4, .o5, .cur { animation: none; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="329" rx="14" fill="#0B1220" stroke="#1B2A45"/>
+  <rect x="28" y="24" width="16" height="3" rx="1.5" fill="#3B82F6"/>
+  <text x="56" y="30" class="mut bar">tuhin@bengaluru: ~</text>
+  <text x="832" y="30" class="mut bar" text-anchor="end">zsh</text>
+  <line x1="0.5" y1="48" x2="859.5" y2="48" stroke="#93A4BF" stroke-opacity="0.08"/>
+
+  <text x="28" y="92"><tspan class="pr">$</tspan><tspan> whoami</tspan></text>
+  <rect class="cover c1" x="28" y="76" width="96" height="22"/>
+
+  <g class="o1">
+    <text x="44" y="120"><tspan class="nm">Tuhin Chakrabarty</tspan><tspan class="mut"> · Software Engineer II at PayU · Bengaluru, India</tspan></text>
+  </g>
+
+  <text x="28" y="152"><tspan class="pr">$</tspan><tspan> cat stack.txt</tspan></text>
+  <rect class="cover c2" x="28" y="136" width="162" height="22"/>
+
+  <g class="o2">
+    <text x="44" y="180">Python<tspan class="mut"> · </tspan>Go<tspan class="mut"> · </tspan>PostgreSQL<tspan class="mut"> · </tspan>Kafka<tspan class="mut"> · </tspan>Kubernetes<tspan class="mut"> · </tspan>AWS</text>
+  </g>
+
+  <text x="28" y="212"><tspan class="pr">$</tspan><tspan> ls ~/projects</tspan></text>
+  <rect class="cover c3" x="28" y="196" width="162" height="22"/>
+
+  <g class="o3">
+    <text x="44" y="240"><tspan class="pj">codemind/</tspan><tspan class="mut" x="176">codebase Q&amp;A with commit-pinned citations</tspan></text>
+  </g>
+  <g class="o4">
+    <text x="44" y="264"><tspan class="pj">Traceveil/</tspan><tspan class="mut" x="176">audit console for personal-data deletion</tspan></text>
+  </g>
+
+  <g class="o5">
+    <text x="28" y="300"><tspan class="pr">$</tspan><tspan> </tspan></text>
+    <rect class="cur" x="47" y="286" width="9" height="18" fill="#E6EDF7"/>
+  </g>
+</svg>
