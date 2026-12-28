@@ -15,18 +15,18 @@ Software Engineer II at PayU, working on payments and backend systems in Python.
 
 <p>
   <a href="https://github.com/Tuhin-SnapD/codemind"><img src="assets/codemind.svg" width="49%" alt="CodeMind card: indexes a Git repository into symbols, routes, tests and CI history, then answers with commit-pinned citations. Running, with a live demo. Python, FastAPI, Tree-sitter, Qdrant."/></a>
-  <a href="https://github.com/Tuhin-SnapD/conductor"><img src="assets/conductor.svg" width="49%" alt="Conductor card: planned platform for orchestrating multi-agent work, with durable state, bounded retries and human checkpoints. Design stage, architecture documents only."/></a>
-  <a href="https://github.com/Tuhin-SnapD/groundline"><img src="assets/groundline.svg" width="49%" alt="Groundline card: planned enterprise retrieval platform with permission-aware documents, hybrid search and citations a reviewer can check. Design stage, architecture documents only."/></a>
-  <a href="https://github.com/Tuhin-SnapD/ModelMesh"><img src="assets/modelmesh.svg" width="49%" alt="ModelMesh card: AI inference control plane at milestone 0, with the control plane, compose stack, observability wiring and CI in place."/></a>
+  <a href="https://github.com/Tuhin-SnapD/conductor"><img src="assets/conductor.svg" width="49%" alt="Conductor card: multi-agent orchestration control plane with durable checkpoints, policy and LLM gateways, and human approvals. MVP built: control plane and console running, local runner only."/></a>
+  <a href="https://github.com/Tuhin-SnapD/groundline"><img src="assets/groundline.svg" width="49%" alt="Groundline card: multi-tenant enterprise RAG platform. Milestone 3: API, auth, RBAC, audit and PostgreSQL row-level security built; retrieval pipeline next."/></a>
+  <a href="https://github.com/Tuhin-SnapD/ModelMesh"><img src="assets/modelmesh.svg" width="49%" alt="ModelMesh card: AI inference control plane at milestone 1, with the OpenAI-compatible gateway, routing, budgets and dashboard built."/></a>
 </p>
 
 **[CodeMind](https://github.com/Tuhin-SnapD/codemind)**: indexes a Git repository into files, symbols, routes, tests and CI history, then answers questions with commit-pinned citations. Python, FastAPI, Tree-sitter, Qdrant. [Live demo](https://tuhin-snapd-codemind.hf.space/).
 
-**[Conductor](https://github.com/Tuhin-SnapD/conductor)**: planned platform for orchestrating multi-agent work, with workflows of agents and tools, durable state, bounded retries and human checkpoints. Design stage: architecture documents and fifteen decision records, no code yet.
+**[Conductor](https://github.com/Tuhin-SnapD/conductor)**: multi-agent orchestration control plane with durable checkpoints, a deny-by-default policy gateway, an LLM gateway, approval gates bound to a canonical payload hash, tiered memory and a trace store. MVP built: FastAPI control plane, SQLite WAL persistence and an operational console, with a local Python runner that executes one agent and two tools end to end. No distributed worker yet.
 
-**[Groundline](https://github.com/Tuhin-SnapD/groundline)**: planned enterprise retrieval and knowledge-intelligence platform. Permission-aware documents, a hybrid of dense, sparse and lexical search, and answers with citations a reviewer can check. Design stage: a PRD, architecture documents and eleven decision records, no code yet.
+**[Groundline](https://github.com/Tuhin-SnapD/groundline)**: multi-tenant enterprise RAG platform. Milestone 3: the platform layer is built, with a FastAPI control plane, JWT and argon2 auth, RBAC, an audit log and PostgreSQL row-level security behind two Alembic migrations. The retrieval pipeline (ingestion, hybrid search, citations) is next, and the console currently runs on fixture data.
 
-**[ModelMesh](https://github.com/Tuhin-SnapD/ModelMesh)**: AI inference control plane, built from the platform layer up. At milestone 0: the FastAPI control plane, the compose stack, OpenTelemetry, Prometheus and Grafana wiring, and CI.
+**[ModelMesh](https://github.com/Tuhin-SnapD/ModelMesh)**: AI inference control plane and multi-provider LLM gateway. At milestone 1: an OpenAI-compatible `/v1/chat/completions` with SSE streaming across OpenAI, Anthropic and Ollama adapters, cost, latency and priority routing, circuit breakers, Redis rate limits, USD budgets with an idempotent ledger, a Next.js dashboard, and CI covering lint, types, tests and migrations.
 
 ### Open source
 
