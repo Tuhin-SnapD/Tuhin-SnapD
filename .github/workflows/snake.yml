@@ -17,7 +17,7 @@ jobs:
         with:
           github_user_name: Tuhin-SnapD
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%2393C5FD&color_dots=%230f1a2b,%231b2b45,%2324406b,%232f5da8,%233B82F6
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
