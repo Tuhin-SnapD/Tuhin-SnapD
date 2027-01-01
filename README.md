@@ -32,7 +32,21 @@ Software Engineer II at PayU, working on payments and backend systems in Python.
 
 ### Open source
 
-**31 pull requests open in review across 27 upstream projects, one merged.** Open in Apache Airflow, dask, celery, redis-py, confluent-kafka-python, mealie, taskiq, optics-framework and 19 more. [See them all](https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD).
+**Open pull requests in projects I don't own**: moto, Metaflow, cloud-custodian, rq, mimesis, redis-py, dask, celery, mypy, pylint, black, optics-framework, and the Razorpay and PhonePe payment SDKs. [See them all](https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD).
+
+### Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tuhin-SnapD&bg_color=0B1220&color=3B82F6&line=3B82F6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Daily contribution activity for Tuhin-SnapD over the last year."/>
+</div>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tuhin-SnapD&theme=github_dark&bg_color=0B1220&title_color=3B82F6&text_color=94A3B8&icon_color=3B82F6&border_color=1E293B" width="49%" alt="Most-used languages by commit volume: Python, then JavaScript, Go and TypeScript."/>
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tuhin-SnapD/Tuhin-SnapD/output/github-contribution-grid-snake-dark.svg" width="100%" alt="An animated snake moving through the contribution squares."/>
+</div>
 
 ### Experience
 
