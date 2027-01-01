@@ -28,6 +28,8 @@ Software Engineer II at PayU, working on payments and backend systems in Python.
 
 **[ModelMesh](https://github.com/Tuhin-SnapD/ModelMesh)**: AI inference control plane and multi-provider LLM gateway. At milestone 1: an OpenAI-compatible `/v1/chat/completions` with SSE streaming across OpenAI, Anthropic and Ollama adapters, cost, latency and priority routing, circuit breakers, Redis rate limits, USD budgets with an idempotent ledger, a Next.js dashboard, and CI covering lint, types, tests and migrations.
 
+**On PyPI**: [understudy-cli](https://pypi.org/project/understudy-cli/) (record tool calls once, replay them deterministically for agent tests), [trawl-batch](https://pypi.org/project/trawl-batch/) (bounded parallel map with per-task timeouts and retries), [plimsoll-loadline](https://pypi.org/project/plimsoll-loadline/) (training-loop numerics: NaN and gradient checks) and [traceveil-audit](https://pypi.org/project/traceveil-audit/) (evidence-first privacy deletion auditing).
+
 ### Open source
 
 **31 pull requests open in review across 27 upstream projects, one merged.** Open in Apache Airflow, dask, celery, redis-py, confluent-kafka-python, mealie, taskiq, optics-framework and 19 more. [See them all](https://github.com/pulls?q=is%3Apr+author%3ATuhin-SnapD).
